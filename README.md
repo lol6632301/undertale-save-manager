@@ -7,7 +7,8 @@ A (probably) functional ChatGPT vibecoded save manager for UNDERTALE on Python w
 - 📂 Organize saves into categories and subfolders
 - ➕ You can add your own saves in a few clicks
 - 🔄 One-click save installation into `%LOCALAPPDATA%\UNDERTALE`  
-- 👁️ Preview `file0` data (name, LV, time, room)  
+- 👁️ Preview `file0` data (name, LV, time, room)
+- 📋 You can change your name in the `file0`
 - 🎵 Optional menu music  
 - ▶️ Launch Undertale directly from the manager  
 - 💾 Auto-saved settings (`config.json`)  
@@ -23,6 +24,7 @@ A (probably) functional ChatGPT vibecoded save manager for UNDERTALE on Python w
 ```bash
 pip install pygame-ce
 ```
+3. Run `main.py`
 
 ### **Method 2 — Download .exe build (I'll add it later)**
 
