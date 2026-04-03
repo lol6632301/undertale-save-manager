@@ -1,5 +1,5 @@
 # undertale-save-manager
-A (probably) functional ChatGPT vibecoded save manager for UNDERTALE on Python with [HylianAngel's saves](https://www.reddit.com/r/Undertale/comments/3szvui/my_undertale_save_files/) by default.
+A (probably) functional ChatGPT vibecoded save manager for UNDERTALE on Python with [HylianAngel's saves](https://www.reddit.com/r/Undertale/comments/3szvui/my_undertale_save_files/) included by default.
 
 
 ## ✨ Features
